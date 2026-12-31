@@ -1,65 +1,104 @@
-# Home Decor Product Analysis
 
 ## Project Overview
-This project focuses on analysing a Home Decor Products dataset using Python. The main objective is to explore product prices, discounts, ratings, brands, categories, shipping details, and promotional offers to identify useful business insights.
+
+This project focuses on analyzing a Home Decor Products dataset using Python to understand product pricing, discounts, ratings, categories, and promotional offers.
+
+The main objective is to explore the dataset, identify patterns and trends, and generate meaningful business insights through Exploratory Data Analysis (EDA) and data visualization.
 
 ## Project Objectives
-- Analyse home decor product prices and discounts.
-- Identify the most popular product categories.
-- Understand product ratings and customer feedback.
-- Compare brands and product prices.
-- Analyse shipping options and promotional deals.
-- Discover patterns and trends through data visualization.
 
-## Dataset Information
-- **Dataset:** Home Decor Products
-- **Total Records:** 8,132
-- **Total Columns:** 14
-- **Format:** CSV
+- Analyze home decor product prices and discounts.
+- Understand product ratings and customer feedback.
+- Identify popular product categories.
+- Compare original prices and discounted prices.
+- Analyze discount distribution across products.
+- Explore relationships between numerical variables.
+- Generate meaningful insights using data visualization.
 
 ## Tools and Technologies
-- Python
-- Jupyter Notebook
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
 
-## Data Cleaning
-The following data-cleaning operations were performed:
-- Checked and handled missing values.
+- **Python** – Programming language
+- **Pandas** – Data manipulation and analysis
+- **NumPy** – Numerical operations
+- **Matplotlib** – Data visualization
+- **Seaborn** – Statistical visualization
+- **Jupyter Notebook** – Development environment
+
+## Dataset Information
+
+The dataset contains home decor product information, including:
+
+| Column | Description |
+|---|---|
+| name | Product name |
+| brand | Product brand |
+| rating | Product rating |
+| price | Selling price |
+| actual price | Original product price |
+| discount | Discount percentage |
+| shipping | Shipping information |
+| category | Product category |
+| deals | Promotional offers |
+| emi | EMI availability |
+| url | Product webpage link |
+
+## Data Cleaning and Preprocessing
+
+The following data cleaning steps were performed:
+
+- Checked dataset structure and data types.
+- Identified and handled missing values.
+- Replaced zero ratings with NaN to represent unrated products.
 - Removed duplicate records.
-- Standardized category names.
-- Cleaned inconsistent text values.
-- Handled zero ratings by classifying them as Not Rated.
-- Created additional columns for discount amount, discount category, and price category.
+- Standardized categorical values.
+- Created new columns for further analysis.
+- Checked for inconsistencies in the dataset.
 
 ## Exploratory Data Analysis (EDA)
 
-The following analysis was performed:
+The project includes the following analysis:
 
-1. Dataset Overview
-2. Statistical Summary
-3. Univariate Analysis
-4. Bivariate Analysis
-5. Multivariate Analysis
-6. GroupBy Analysis
-7. Pivot Table Analysis
-8. Correlation Analysis
-9. Data Visualization
+1. **Dataset Overview** – Understanding dataset structure, shape, columns, and data types.
+2. **Statistical Summary** – Analyzing numerical columns using descriptive statistics.
+3. **Univariate Analysis** – Exploring individual variables such as price, rating, and discount.
+4. **Bivariate Analysis** – Understanding relationships between two variables.
+5. **Multivariate Analysis** – Exploring relationships among multiple variables.
+6. **GroupBy Analysis** – Comparing product information across categories and brands.
+7. **Pivot Table Analysis** – Summarizing data for meaningful comparisons.
+8. **Correlation Analysis** – Identifying relationships between numerical variables.
+9. **Data Visualization** – Presenting insights through charts and graphs.
 
-## Key Findings
-- Medium-discount products account for approximately 66% of products.
-- High-discount products account for approximately 23%.
-- Mid-range products represent approximately 43% of the dataset.
-- Budget products represent approximately 42%.
-- Wall clocks are the largest product category.
-- The dataset contains products from 227 unique brands.
+## Key Findings and Insights
+
+- Medium-discount products represent the largest discount category.
+- Mid-range and budget products make up the majority of the product price distribution.
+- Wall clocks are the most represented product category.
+- Product ratings provide an overview of customer feedback.
+- Product price and actual price have a strong positive correlation.
+- Discount amount is positively associated with original product price.
+- Promotional offers and shipping information vary across products.
 
 ## Conclusion
-This project helped explore the Home Decor Products dataset and identify patterns in product pricing, discounts, ratings, categories, and shipping. Data analysis and visualization provide useful insights that can support better business understanding and decision-making.
+
+This project provided an opportunity to explore and analyze home decor product data using Python.
+
+Through data cleaning, exploratory data analysis, statistical analysis, and visualization, meaningful insights were identified regarding product pricing, discounts, ratings, and categories.
+
+The analysis demonstrates how Python can be used to transform raw product data into useful information that supports better understanding of product trends and pricing patterns.
+
+## Skills Demonstrated
+
+- Data Cleaning
+- Data Preprocessing
+- Exploratory Data Analysis (EDA)
+- Data Manipulation
+- Statistical Analysis
+- Data Visualization
+- Python Programming
+- Business Insights Generation
 
 ## Lishaponnu
-**[Your Name]**
 
-Python Data Analysis Project
+**Lisha**
+
+GitHub: [Add your GitHub profile link here]
