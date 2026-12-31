@@ -1,5 +1,4 @@
 # The-Home-Decor-Product-Analysis-project
-#  Home Decor Product Analysis
 
 ##  Project Overview
 This project focuses on analysing a Home Decor Products dataset using Python. The main objective is to explore product prices, discounts, ratings, brands, categories, shipping details, and promotional offers to identify useful business insights.
